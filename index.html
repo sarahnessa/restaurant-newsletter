@@ -1,9 +1,12 @@
-<!doctype html>
-<html lang="en">
+<!DOCTYPE html>
+<html lang="en" xmlns="http://www.w3.org/1999/xhtml" xmlns:v="urn:schemas-microsoft-com:vml" xmlns:o="urn:schemas-microsoft-com:office:office">
   <head>
     <!-- SECTION: Meta -->
     <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="supported-color-schemes" content="light dark" />
+
     <title>Lumina Pizza · New Chef, Elevated Menu</title>
 
     <style type="text/css">
@@ -13,8 +16,22 @@
       }
 
       /* DARK MODE */
-      @media (prefers-color-scheme: dark) {
+      :root {
+        color-scheme: light dark;
+        supported-color-schemes: light dark;
+      }
 
+      @media (prefers-color-scheme: dark) {
+        .dark-bg {
+          background-color: #1A242E !important;
+        }
+        .dark-text {
+          color: #FEFFE6 !important;
+        }
+
+        /* Outlook App Fixes (Android, iOS, and Windows Desktop)*/
+        [data-ogsc] .dark-bg, [data-ogsb] .dark-bg { background-color: #1A242E !important; }
+        [data-ogsc] .dark-text, [data-ogsb] .dark-text { color: #FEFFE6 !important; }
       }
 
       /* MOBILE MEDIA QUERY */
@@ -39,9 +56,6 @@
           line-height: 100%;
           outline: none;
           text-decoration: none;
-        }
-        table {
-          border-collapse: collapse !important;
         }
         body {
           height: 100% !important;
@@ -75,6 +89,7 @@
   </head>
 
   <body
+    class="dark-bg dark-text"
     bg-color="#f1e4e4"
     style="
       box-sizing: border-box;
@@ -88,6 +103,7 @@
   >
     <!-- SECTION: Email Wrapper -->
     <table
+      class="dark-bg dark-text"
       style="width: 100%; background-color: #f6f0ee; padding-top: 32px"
       role="presentation"
       cellpadding="0"
@@ -97,7 +113,7 @@
       <tr>
         <td align="center">
           <table
-            style="width: 100%; max-width: 640px; margin: 0 auto"
+            style="width: 100%; max-width: 640px; margin: 0 auto;"
             role="presentation"
             cellpadding="0"
             cellspacing="0"
@@ -115,11 +131,13 @@
             <!-- SECTION: Header / Hero -->
             <tr>
               <td
-                bg-color="#ffffff"
+                cellpadding="0"
+                cellspacing="0"
+                bg-color="#FEFFE6"
                 style="
                   position: relative;
                   overflow: hidden;
-                  background-color: #ffffff;
+                  background-color: #FEFFE6;
                   border-radius: 26px;
                   padding: 32px 28px 36px;
                   border: 1px solid #e5e7eb;
@@ -127,7 +145,7 @@
                 "
               >
                 <div
-                  bg-color="#ffffff"
+                  bg-color="#FEFFE6"
                   style="
                     display: inline-block;
                     padding: 4px 10px;
@@ -175,7 +193,7 @@
                 </p>
                 <a
                   href="#reserve"
-                  bg-color="#ea580c;"
+                  bg-color="#fa8f15;"
                   style="
                     min-width: 180px;
                     padding: 10px 22px;
@@ -189,7 +207,7 @@
                     border: none;
                     cursor: pointer;
                     color: #111827;
-                    background-color: #ea580c;
+                    background-color: #fa8f15;
                     background-image: radial-gradient(circle, #fa8f15, #f97316);
                   "
                   >Reserve Chef's Table</a
@@ -212,9 +230,10 @@
                       class="stack-column"
                       valign="top"
                       bg-color="#ffffff"
-                      style="padding: 18px 28px 28px; max-width: 320px"
+                      style="padding: 18px 28px 28px; max-width: 35%;"
                     >
                       <h2
+                        class="dark-text"
                         style="
                           font-family:
                             &quot;Croissant One&quot;,
@@ -273,7 +292,7 @@
                       "
                     >
                       <img
-                        style="display: block; max-width: 280px"
+                        style="display: block; max-width: 280px; border-radius: 50%; object-fit: cover;"
                         alt="Chef Alessia Moro"
                         src="https://images.unsplash.com/photo-1585358682246-23acb1561f6b?q=80&w=280&auto=format&fit=crop"
                       />
@@ -287,6 +306,7 @@
             <tr>
               <td bg-color="#ffffff" style="padding: 12px 28px 28px">
                 <h2
+                  class="dark-text"
                   style="
                     font-family:
                       &quot;Croissant One&quot;, &quot;Times New Roman&quot;,
@@ -358,7 +378,6 @@
                         style="
                           font-family:
                             'Croissant One', 'Times New Roman', Times, serif;
-                            serif;
                           font-size: 24px;
                           letter-spacing: -0.04em;
                           margin: 12px 0 6px;
@@ -484,8 +503,8 @@
                         margin-top: 14px;
                         background-image:
                           radial-gradient(
-                            circle at 50% 0,
-                            rgba(248, 250, 252, 0.9),
+                            circle at 60% 0,
+                            rgba(248, 250, 252, 0.2),
                             transparent 55%
                           ),
                           radial-gradient(
@@ -565,6 +584,7 @@
             <tr>
               <td bg-color="#ffffff" style="padding: 20px 28px 28px">
                 <h2
+                  class="dark-text"
                   style="
                     margin-top: 0;
                     font-family:
@@ -666,6 +686,7 @@
                 "
               >
                 <h2
+                  class="dark-text"
                   align="left"
                   style="
                     text-align: left;
@@ -698,6 +719,7 @@
                 <a
                   href="https://example.com/reserve"
                   align="center"
+                  bg-color="#6366f1"
                   style="
                     min-width: 180px;
                     padding: 10px 22px;
@@ -711,7 +733,7 @@
                     text-align: center;
                     border: none;
                     cursor: pointer;
-                    background-color: #22c55e;
+                    background-color: #6366f1;
                     background-image: linear-gradient(
                       to right,
                       #6366f1,
@@ -750,6 +772,7 @@
                 "
               >
                 <p
+                  class="dark-text"
                   style="
                     padding: 0 0 4px;
                     font-family:
