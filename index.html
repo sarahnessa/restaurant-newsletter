@@ -94,7 +94,7 @@
     .bg-canvas { background-color: #F5E2CE !important; }
     .bg-hero { background-color: #9D9A55 !important; }
     .bg-card { background-color: #DFBC94 !important; }
-    .bg-pill-primary { background-color: #B53324 !important; color: #F5E2CE !important; }
+    .bg-pill-primary { background-color: #B53324 !important; color: #F5E2CE !important; box-shadow: 0 3px 0 #2C221E !important; }
     .bg-pill-secondary { background-color: #E5A657 !important; color: #2C221E !important; }
     .bg-footer { background-color: #EEDAC1 !important; }
 
@@ -108,10 +108,10 @@
 
     /* Decorative Gingham Strip */
     .gingham-band {
-      background-color: #DFBC94;
+      background-color: #E8D5B7;
       background-image:
-        linear-gradient(90deg, rgba(138, 136, 53, 0.35) 50%, transparent 50%),
-        linear-gradient(rgba(138, 136, 53, 0.35) 50%, transparent 50%);
+        repeating-linear-gradient(90deg, rgba(157, 154, 85, 0.45) 0px, rgba(157, 154, 85, 0.45) 14px, transparent 14px, transparent 28px),
+        repeating-linear-gradient(0deg, rgba(157, 154, 85, 0.45) 0px, rgba(157, 154, 85, 0.45) 14px, transparent 14px, transparent 28px);
       background-size: 28px 28px;
     }
 
@@ -120,12 +120,9 @@
       height: 12px;
       line-height: 12px;
       font-size: 1px;
-      background-color: #F5E2CE;
+      background-color: #DFBC94;
       background-image:
-        linear-gradient(45deg, #2C221E 25%, transparent 25%),
-        linear-gradient(-45deg, #2C221E 25%, transparent 25%),
-        linear-gradient(45deg, transparent 75%, #2C221E 75%),
-        linear-gradient(-45deg, transparent 75%, #2C221E 75%);
+        repeating-conic-gradient(#9D9A55 0% 25%, #DFBC94 0% 50%) !important;
       background-size: 12px 12px;
       background-position: 0 0, 0 6px, 6px -6px, -6px 0px;
     }
@@ -347,6 +344,16 @@
       background-color: #DFBC94 !important;
       border-color: #2C221E !important;
       box-shadow: 4px 4px 0 #2C221E !important;
+    }
+    html[data-theme="light"] .gingham-band {
+      background-color: #E8D5B7 !important;
+      background-image:
+        repeating-linear-gradient(90deg, rgba(157, 154, 85, 0.45) 0px, rgba(157, 154, 85, 0.45) 14px, transparent 14px, transparent 28px),
+        repeating-linear-gradient(0deg, rgba(157, 154, 85, 0.45) 0px, rgba(157, 154, 85, 0.45) 14px, transparent 14px, transparent 28px) !important;
+    }
+    html[data-theme="light"] .checker-divider-olive {
+      background-color: #DFBC94 !important;
+      background-image: repeating-conic-gradient(#9D9A55 0% 25%, #DFBC94 0% 50%) !important;
     }
     html[data-theme="light"] .bio-eyebrow,
     html[data-theme="light"] .text-primary { color: #2C221E !important; }
@@ -754,7 +761,7 @@
                CHECKERBOARD DIVIDER (Olive & Biscuit)
                ===================================================== -->
           <tr>
-            <td class="checker-divider-olive" style="height: 12px; line-height: 12px; font-size: 1px; background-color: #DFBC94; background-image: repeating-conic-gradient(#8A8835 0% 25%, #DFBC94 0% 50%); background-size: 12px 12px;">&nbsp;</td>
+            <td class="checker-divider-olive" style="height: 12px; line-height: 12px; font-size: 1px; background-color: #DFBC94; background-image: repeating-conic-gradient(#9D9A55 0% 25%, #DFBC94 0% 50%); background-size: 12px 12px;">&nbsp;</td>
           </tr>
 
           <!-- =====================================================
