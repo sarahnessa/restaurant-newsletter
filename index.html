@@ -282,6 +282,129 @@
       }
     }
 
+    /* Manual Preview Override Rules (Browser QA only) */
+    html[data-theme="dark"],
+    html[data-theme="dark"] body,
+    html[data-theme="dark"] .bg-canvas {
+      background-color: #1F1A17 !important;
+      color: #F5E2CE !important;
+    }
+    html[data-theme="dark"] .bg-hero { background-color: #9E431E !important; }
+    html[data-theme="dark"] .bg-card { background-color: #5B483A !important; }
+    html[data-theme="dark"] .bio-card-inner {
+      background-color: #6B5644 !important;
+      border-color: #E8D5B7 !important;
+      box-shadow: 4px 4px 0 #E8D5B7 !important;
+    }
+    html[data-theme="dark"] .bio-eyebrow { color: #E9A752 !important; }
+    html[data-theme="dark"] .bg-pill-primary,
+    html[data-theme="dark"] .btn-cta {
+      background-color: #E9A752 !important;
+      color: #1F1A17 !important;
+      border-color: #1F1A17 !important;
+      box-shadow: 0 3px 0 #1F1A17 !important;
+    }
+    html[data-theme="dark"] .bg-pill-secondary {
+      background-color: #ACCAB2 !important;
+      color: #1F1A17 !important;
+      border-color: #1F1A17 !important;
+    }
+    html[data-theme="dark"] .text-primary,
+    html[data-theme="dark"] .text-hero-sub,
+    html[data-theme="dark"] .text-accent { color: #F5E2CE !important; }
+    html[data-theme="dark"] .text-hero-title { color: #E9A752 !important; }
+    html[data-theme="dark"] .border-ink { border-color: #1F1A17 !important; }
+    html[data-theme="dark"] .border-dashed-box { border: 2px dashed #F5E2CE !important; }
+    html[data-theme="dark"] .gingham-band {
+      background-color: #2E2622 !important;
+      background-image:
+        linear-gradient(90deg, rgba(120, 97, 77, 0.45) 50%, transparent 50%),
+        linear-gradient(rgba(120, 97, 77, 0.45) 50%, transparent 50%) !important;
+    }
+    html[data-theme="dark"] .chef-arch-frame { border-color: #E8D5B7 !important; }
+    html[data-theme="dark"] .checker-divider-olive {
+      background-color: #5B483A !important;
+      background-image: repeating-conic-gradient(#2E2622 0% 25%, #78614D 0% 50%) !important;
+    }
+    html[data-theme="dark"] .feature-pill {
+      background-color: #362C25 !important;
+      color: #F5E2CE !important;
+      border-color: #5B483A !important;
+    }
+    html[data-theme="dark"] .bg-footer { background-color: #2C2520 !important; }
+    html[data-theme="dark"] .social-light { display: none !important; mso-hide: all; }
+    html[data-theme="dark"] .social-dark { display: block !important; mso-hide: none; }
+
+    html[data-theme="light"],
+    html[data-theme="light"] body,
+    html[data-theme="light"] .bg-canvas {
+      background-color: #F5E2CE !important;
+      color: #2C221E !important;
+    }
+    html[data-theme="light"] .bg-hero { background-color: #9D9A55 !important; }
+    html[data-theme="light"] .bg-card { background-color: #DFBC94 !important; }
+    html[data-theme="light"] .bio-card-inner {
+      background-color: #DFBC94 !important;
+      border-color: #2C221E !important;
+      box-shadow: 4px 4px 0 #2C221E !important;
+    }
+    html[data-theme="light"] .bio-eyebrow,
+    html[data-theme="light"] .text-primary { color: #2C221E !important; }
+    html[data-theme="light"] .bg-pill-primary,
+    html[data-theme="light"] .btn-cta {
+      background-color: #B53324 !important;
+      color: #F5E2CE !important;
+      border-color: #2C221E !important;
+      box-shadow: 0 3px 0 #2C221E !important;
+    }
+    html[data-theme="light"] .bg-pill-secondary {
+      background-color: #E5A657 !important;
+      color: #2C221E !important;
+      border-color: #2C221E !important;
+    }
+    html[data-theme="light"] .text-hero-title { color: #E5A657 !important; }
+    html[data-theme="light"] .text-hero-sub { color: #F5E2CE !important; }
+    html[data-theme="light"] .text-accent { color: #B53324 !important; }
+    html[data-theme="light"] .border-dashed-box { border: 2px dashed #2C221E !important; }
+    html[data-theme="light"] .feature-pill {
+      background-color: #F5E2CE !important;
+      color: #2C221E !important;
+      border-color: #C8A986 !important;
+    }
+    html[data-theme="light"] .bg-footer { background-color: #EEDAC1 !important; }
+    html[data-theme="light"] .social-light { display: block !important; mso-hide: none; }
+    html[data-theme="light"] .social-dark { display: none !important; mso-hide: all; }
+
+    /* Preview Toolbar */
+    .qa-theme-bar {
+      position: fixed;
+      right: 16px;
+      bottom: 16px;
+      z-index: 9999;
+      display: flex;
+      gap: 6px;
+      padding: 6px;
+      border-radius: 999px;
+      background: #2C221E;
+      border: 2px solid #E5A657;
+      box-shadow: 0 6px 18px rgba(0, 0, 0, 0.28);
+      font-family: 'Courier Prime', monospace;
+    }
+    .qa-theme-btn {
+      border: 0;
+      border-radius: 999px;
+      padding: 6px 12px;
+      font-size: 12px;
+      font-weight: 700;
+      cursor: pointer;
+      background: transparent;
+      color: #F5E2CE;
+    }
+    .qa-theme-btn[aria-pressed="true"] {
+      background: #E5A657;
+      color: #2C221E;
+    }
+
    
 
     /* Gmail App Dark Mode Targeting */
@@ -932,6 +1055,34 @@
     </tr>
   </table>
 
- 
+ <!-- Browser-only Light / Dark Preview Toggle (remove before sending) -->
+<div class="qa-theme-bar" role="group" aria-label="Preview color scheme">
+  <button type="button" class="qa-theme-btn" data-theme-btn="auto" aria-pressed="true">Auto</button>
+  <button type="button" class="qa-theme-btn" data-theme-btn="light" aria-pressed="false">Light</button>
+  <button type="button" class="qa-theme-btn" data-theme-btn="dark" aria-pressed="false">Dark</button>
+</div>
+<script>
+  (function () {
+    var root = document.documentElement;
+    var buttons = document.querySelectorAll('[data-theme-btn]');
+
+    function applyTheme(mode) {
+      if (mode === 'light' || mode === 'dark') {
+        root.setAttribute('data-theme', mode);
+      } else {
+        root.removeAttribute('data-theme');
+      }
+      buttons.forEach(function (btn) {
+        btn.setAttribute('aria-pressed', String(btn.getAttribute('data-theme-btn') === mode));
+      });
+    }
+
+    buttons.forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        applyTheme(btn.getAttribute('data-theme-btn'));
+      });
+    });
+  })();
+</script>
 </body>
 </html>
